@@ -1,4 +1,16 @@
-## Hi there 👋
+## 💫 Hi there 👋, Glad to have you here ❣️
+
+👨‍💻 About Me
+
+I'm an aspiring Data Analyst with 6 months of professional experience as a Financial Analyst, passionate about transforming raw data into meaningful insights that drive smarter business decisions.
+
+I have developed strong technical skills in SQL, Python, Advanced Excel, and Data Visualization, with a keen interest in analyzing complex datasets, identifying trends, and solving real-world business problems.
+
+🚀 I'm continuously expanding my knowledge in Generative AI and emerging technologies to stay ahead in the evolving world of data analytics.
+
+🎯 My goal is to contribute to an innovative, growth-oriented organization where I can apply my analytical skills, collaborate with talented professionals, and continuously develop my expertise.
+
+💡 My Philosophy: "Data is not just about numbers; it's about discovering insights that create impact."
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/feed/foryou/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:niranjankumarravi19@gmail.com) 
@@ -28,13 +40,7 @@
 **Niranjan100x/Niranjan100x** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
+🔭 I'm currently expanding my expertise in Generative AI and Data Analytics.
+🌱 I strongly believe in the power of data to drive innovation and smarter decisions.
+👯 I'm seeking opportunities with innovative tech companies and organizations that foster continuous learning, professional growth, and a collaborative work environment.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
